@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f6f2" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Stall</title>
+    <!-- Cascade layer order: tailwind ke base ke baad MUI, phir utilities.
+         Ye emotion-insertion-point se pehle hona zaroori hai. -->
+    <style>@layer theme, base, mui, components, utilities;</style>
+    <meta name="emotion-insertion-point" content="" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

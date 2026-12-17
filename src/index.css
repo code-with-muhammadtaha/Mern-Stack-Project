@@ -1,0 +1,31 @@
+@layer theme, base, mui, components, utilities;
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Instrument Sans Variable", system-ui, sans-serif;
+  --font-serif: "Newsreader Variable", Georgia, serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+
+  --color-bg: #f7f6f2;
+  --color-paper: #fffefb;
+  --color-ink: #181816;
+  --color-muted: #6b6a62;
+  --color-line: #e3e1d8;
+  --color-stone: #ecebe4;
+  --color-accent: #2d4a3e;
+  --color-like: #b3402a;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+  ::selection {
+    background: #d9e3dc;
+  }
+}
